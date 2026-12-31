@@ -7,6 +7,14 @@
     <link rel="icon" href="data:," />
     <title>Mini Aspirador de Pó Portátil 3 em 1 — Pague na Entrega</title>
     <meta name="description" content="Mini Aspirador de Pó Portátil 3 em 1 sem fio: aspira, sopra e infla. Oferta por tempo limitado: 1 unidade de R$ 169,90 por R$ 139,90 ou 2 unidades de R$ 249,90 por R$ 199,00. Frete grátis e pagamento somente na entrega." />
+    <!-- Google tag (gtag.js) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=AW-18569579344"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'AW-18569579344');
+    </script>
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link href="https://fonts.googleapis.com/css2?family=Anton&family=Archivo:wght@400;500;600;700;800;900&display=swap" rel="stylesheet" />
@@ -883,6 +891,58 @@
         video.addEventListener('ended', function () {
           label.textContent = 'Toque para assistir de novo';
           showButton();
+        });
+      })();
+    </script>
+    <script>
+      /* Eventos de clique do Google Ads (AW-18569579344).
+         Só registram o clique: não usam preventDefault nem atrasam a
+         navegação, então os links de compra e WhatsApp funcionam normalmente. */
+      (function () {
+        function track(eventName, params) {
+          if (typeof window.gtag === 'function') {
+            window.gtag('event', eventName, params);
+          }
+        }
+
+        /* Botões de compra (checkout Logzz): 1 unidade e kit com 2 unidades */
+        document.querySelectorAll('a.cta[href*="entrega.logzz.com.br"]').forEach(function (link) {
+          link.addEventListener('click', function () {
+            var isKit = link.href.indexOf('2-unidades') !== -1;
+            track('clique_compra', {
+              event_category: 'compra',
+              event_label: isKit ? 'Kit com 2 unidades' : '1 unidade',
+              value: isKit ? 199.00 : 139.90,
+              currency: 'BRL',
+              link_url: link.href
+            });
+          });
+        });
+
+        /* Botão fixo "Pedir agora" (leva até as ofertas) */
+        document.querySelectorAll('a.sticky-btn').forEach(function (link) {
+          link.addEventListener('click', function () {
+            track('clique_pedir_agora', {
+              event_category: 'compra',
+              event_label: 'Barra fixa - Pedir agora'
+            });
+          });
+        });
+
+        /* Todos os botões e links de WhatsApp da página */
+        document.querySelectorAll('a[href*="wa.me/"]').forEach(function (link) {
+          link.addEventListener('click', function () {
+            var label = link.classList.contains('whatsapp-float')
+              ? 'Botão flutuante'
+              : link.classList.contains('whats-btn')
+                ? 'Botão da seção final'
+                : 'Link nas dúvidas frequentes';
+            track('clique_whatsapp', {
+              event_category: 'contato',
+              event_label: label,
+              link_url: link.href
+            });
+          });
         });
       })();
     </script>
