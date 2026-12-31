@@ -6,7 +6,7 @@
     <meta name="color-scheme" content="light" />
     <link rel="icon" href="data:," />
     <title>Mini Aspirador de Pó Portátil 3 em 1 — Pague na Entrega</title>
-    <meta name="description" content="Mini Aspirador de Pó Portátil 3 em 1 sem fio: aspira, sopra e infla. 1 unidade por R$ 139,90 ou 2 unidades por R$ 199,90. Frete grátis e pagamento somente na entrega." />
+    <meta name="description" content="Mini Aspirador de Pó Portátil 3 em 1 sem fio: aspira, sopra e infla. Oferta por tempo limitado: 1 unidade de R$ 169,90 por R$ 139,90 ou 2 unidades de R$ 249,90 por R$ 199,00. Frete grátis e pagamento somente na entrega." />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link href="https://fonts.googleapis.com/css2?family=Anton&family=Archivo:wght@400;500;600;700;800;900&display=swap" rel="stylesheet" />
@@ -244,6 +244,52 @@
       }
       .cta:active { background: var(--green-dark); }
       .cta:focus-visible, .whats-btn:focus-visible, summary:focus-visible { outline: 3px solid var(--ink); outline-offset: 3px; }
+      .urgency {
+        background: var(--red);
+        color: #fff;
+        text-align: center;
+        font-weight: 900;
+        text-transform: uppercase;
+        font-size: clamp(16px, 4.8vw, 21px);
+        line-height: 1.3;
+        padding: 13px 14px;
+        border: 3px solid #000;
+        border-radius: 14px;
+        margin: 0 auto 26px;
+        max-width: 640px;
+      }
+      .urgency span { display: block; font-weight: 700; text-transform: none; font-size: clamp(14px, 4vw, 16.5px); margin-top: 3px; }
+      .offer .was {
+        font-weight: 800;
+        font-size: clamp(17px, 4.8vw, 20px);
+        color: var(--muted);
+        margin: 8px 0 0;
+        line-height: 1.3;
+      }
+      .offer .was s { color: var(--red); text-decoration-thickness: 3px; }
+      .offer .off {
+        display: inline-block;
+        background: var(--red);
+        color: #fff;
+        font-weight: 900;
+        font-size: 14px;
+        text-transform: uppercase;
+        padding: 4px 10px;
+        border-radius: 999px;
+        vertical-align: middle;
+        margin-left: 6px;
+        transform: rotate(-2deg);
+      }
+      .offer .now { font-weight: 900; text-transform: uppercase; font-size: 15px; color: var(--green-dark); margin: 6px 0 0; }
+      .offer .last-units {
+        font-weight: 900;
+        text-transform: uppercase;
+        color: var(--red);
+        font-size: clamp(14px, 4vw, 16px);
+        line-height: 1.35;
+        margin: 0 0 14px;
+      }
+      .final .urgency { margin-bottom: 26px; }
       .offer-note { text-align: center; font-weight: 800; font-size: clamp(16px, 4.6vw, 20px); margin: 24px 0 0; line-height: 1.5; }
       .offer-note .free { color: var(--green-dark); text-transform: uppercase; }
 
@@ -453,24 +499,34 @@
           <span>Escolha a sua opção e agende. Você não paga nada agora.</span>
         </p>
 
+        <p class="urgency">Últimas unidades
+          <span>Oferta por tempo limitado — garanta a sua antes que acabe.</span>
+        </p>
+
         <div class="offer-grid">
           <div class="offer">
             <p class="qty">1 unidade</p>
+            <p class="was">De <s>R$ 169,90</s><span class="off">18% OFF</span></p>
+            <p class="now">Por apenas</p>
             <p class="price"><small>R$</small> 139,90</p>
-            <p class="detail">Frete grátis<br />Pagamento somente na entrega</p>
+            <p class="detail">Você economiza R$ 30,00<br />Frete grátis<br />Pagamento somente na entrega</p>
+            <p class="last-units">Últimas unidades</p>
             <a class="cta" href="https://entrega.logzz.com.br/pay/whsxk-1-unidade">Quero 1 unidade</a>
           </div>
 
           <div class="offer kit">
             <span class="tag">Mais vantajoso</span>
             <p class="qty">Kit com 2 unidades</p>
-            <p class="price"><small>R$</small> 199,90</p>
-            <p class="detail">Sai por R$ 99,95 cada<br /><span class="save">Você economiza R$ 79,90</span><br />Frete grátis &bull; Pague na entrega</p>
+            <p class="was">De <s>R$ 249,90</s><span class="off">20% OFF</span></p>
+            <p class="now">Por apenas</p>
+            <p class="price"><small>R$</small> 199,00</p>
+            <p class="detail">Sai por R$ 99,50 cada<br /><span class="save">Você economiza R$ 50,90</span><br />Frete grátis &bull; Pague na entrega</p>
+            <p class="last-units">Últimas unidades</p>
             <a class="cta" href="https://entrega.logzz.com.br/pay/jsxjv-2-unidades">Quero 2 unidades</a>
           </div>
         </div>
 
-        <p class="offer-note"><span class="free">Frete grátis</span> &bull; Pague somente na entrega<br />Cartão, Pix ou dinheiro direto ao entregador</p>
+        <p class="offer-note"><span class="free">Frete grátis</span> &bull; Pague somente na entrega<br />Cartão, Pix ou dinheiro direto ao entregador<br /><span style="color:var(--red);text-transform:uppercase">Últimas unidades &bull; Oferta por tempo limitado</span></p>
       </section>
 
       <section id="beneficios">
@@ -529,7 +585,7 @@
           <div class="step">
             <span class="num">1</span>
             <h3>Escolha a opção</h3>
-            <p>1 unidade por R$ 139,90 ou o kit com 2 unidades por R$ 199,90, com frete grátis.</p>
+            <p>1 unidade de R$ 169,90 por R$ 139,90 ou o kit com 2 unidades de R$ 249,90 por R$ 199,00, com frete grátis. Oferta por tempo limitado.</p>
           </div>
           <div class="step">
             <span class="num">2</span>
@@ -563,7 +619,7 @@
 
           <details>
             <summary>O frete é grátis mesmo?</summary>
-            <div class="answer">Sim, o <strong>frete é grátis</strong>. Você paga somente o valor do produto na entrega: R$ 139,90 (1 unidade) ou R$ 199,90 (kit com 2 unidades).</div>
+            <div class="answer">Sim, o <strong>frete é grátis</strong>. Você paga somente o valor do produto na entrega: de R$ 169,90 por R$ 139,90 (1 unidade) ou de R$ 249,90 por R$ 199,00 (kit com 2 unidades).</div>
           </details>
 
           <details>
@@ -573,12 +629,12 @@
 
           <details>
             <summary>Como faço para pedir?</summary>
-            <div class="answer">É só tocar no botão da opção que você quer — <strong>1 unidade por R$ 139,90</strong> ou <strong>2 unidades por R$ 199,90</strong> — preencher seus dados de entrega e agendar. Se preferir, peça pelo <a href="https://wa.me/5586998009413?text=Ol%C3%A1!%20Quero%20pedir%20o%20mini%20aspirador%20port%C3%A1til." target="_blank" rel="noopener">botão do WhatsApp</a> aqui na página.</div>
+            <div class="answer">É só tocar no botão da opção que você quer — <strong>1 unidade de R$ 169,90 por R$ 139,90</strong> ou <strong>2 unidades de R$ 249,90 por R$ 199,00</strong> — preencher seus dados de entrega e agendar. Se preferir, peça pelo <a href="https://wa.me/5586998009413?text=Ol%C3%A1!%20Quero%20pedir%20o%20mini%20aspirador%20port%C3%A1til." target="_blank" rel="noopener">botão do WhatsApp</a> aqui na página.</div>
           </details>
 
           <details>
             <summary>Quanto custa?</summary>
-            <div class="answer"><strong>1 unidade: R$ 139,90.</strong> <strong>Kit com 2 unidades: R$ 199,90</strong> — sai por R$ 99,95 cada e você <strong>economiza R$ 79,90</strong> em relação a duas unidades avulsas. Nos dois casos, o frete é grátis e o pagamento é só na entrega.</div>
+            <div class="answer"><strong>1 unidade: de R$ 169,90 por R$ 139,90</strong> (18% OFF). <strong>Kit com 2 unidades: de R$ 249,90 por R$ 199,00</strong> (20% OFF) — sai por R$ 99,50 cada. É uma <strong>oferta por tempo limitado, nas últimas unidades</strong>. Nos dois casos, o frete é grátis e o pagamento é só na entrega.</div>
           </details>
 
           <details>
@@ -617,19 +673,29 @@
         <p class="pay-huge">Pague na Entrega</p>
         <p class="final-sub">Frete grátis e nenhum pagamento agora.<br />Você só paga quando o aspirador estiver na sua mão.</p>
 
+        <p class="urgency">Últimas unidades
+          <span>Oferta por tempo limitado — garanta a sua antes que acabe.</span>
+        </p>
+
         <div class="offer-grid">
           <div class="offer">
             <p class="qty">1 unidade</p>
+            <p class="was">De <s>R$ 169,90</s><span class="off">18% OFF</span></p>
+            <p class="now">Por apenas</p>
             <p class="price"><small>R$</small> 139,90</p>
-            <p class="detail">Frete grátis<br />Pagamento somente na entrega</p>
+            <p class="detail">Você economiza R$ 30,00<br />Frete grátis<br />Pagamento somente na entrega</p>
+            <p class="last-units">Últimas unidades</p>
             <a class="cta" href="https://entrega.logzz.com.br/pay/whsxk-1-unidade">Quero 1 unidade</a>
           </div>
 
           <div class="offer kit">
             <span class="tag">Mais vantajoso</span>
             <p class="qty">Kit com 2 unidades</p>
-            <p class="price"><small>R$</small> 199,90</p>
-            <p class="detail">Sai por R$ 99,95 cada<br /><span class="save">Você economiza R$ 79,90</span><br />Frete grátis &bull; Pague na entrega</p>
+            <p class="was">De <s>R$ 249,90</s><span class="off">20% OFF</span></p>
+            <p class="now">Por apenas</p>
+            <p class="price"><small>R$</small> 199,00</p>
+            <p class="detail">Sai por R$ 99,50 cada<br /><span class="save">Você economiza R$ 50,90</span><br />Frete grátis &bull; Pague na entrega</p>
+            <p class="last-units">Últimas unidades</p>
             <a class="cta" href="https://entrega.logzz.com.br/pay/jsxjv-2-unidades">Quero 2 unidades</a>
           </div>
         </div>
@@ -650,7 +716,7 @@
 
       <footer>
         <strong>Mini Aspirador Portátil 3 em 1</strong><br />
-        1 unidade por R$ 139,90 &bull; Kit com 2 unidades por R$ 199,90<br />
+        1 unidade de R$ 169,90 por R$ 139,90 &bull; Kit com 2 unidades de R$ 249,90 por R$ 199,00<br />Últimas unidades &bull; Oferta por tempo limitado<br />
         Dúvidas pelo botão do WhatsApp
       </footer>
     </div>
@@ -659,7 +725,7 @@
       <div class="sticky-inner">
         <div class="sticky-text">
           <div class="t1">Pague na entrega</div>
-          <div class="t2">Frete grátis &bull; a partir de R$ 139,90</div>
+          <div class="t2">Últimas unidades &bull; de R$ 169,90 por R$ 139,90</div>
         </div>
         <a class="sticky-btn" href="#ofertas">Pedir agora</a>
       </div>
