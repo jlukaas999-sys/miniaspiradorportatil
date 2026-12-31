@@ -293,6 +293,64 @@
       .offer-note { text-align: center; font-weight: 800; font-size: clamp(16px, 4.6vw, 20px); margin: 24px 0 0; line-height: 1.5; }
       .offer-note .free { color: var(--green-dark); text-transform: uppercase; }
 
+      /* ---------- Formas de pagamento na entrega ---------- */
+      .pay-block { max-width: 640px; margin: 28px auto 0; }
+      .pay-block-title {
+        font-family: "Anton", "Archivo", Arial, sans-serif;
+        font-weight: 400;
+        text-transform: uppercase;
+        text-align: center;
+        font-size: clamp(25px, 6.8vw, 36px);
+        line-height: 1.12;
+        margin: 0 0 6px;
+      }
+      .pay-block-title .hl { color: var(--green-dark); }
+      .pay-block-sub {
+        text-align: center;
+        font-weight: 800;
+        font-size: clamp(16px, 4.6vw, 20px);
+        line-height: 1.45;
+        margin: 0 0 18px;
+      }
+      .pay-block-sub .free { background: var(--yellow); padding: 2px 10px; border-radius: 8px; white-space: nowrap; }
+      .pay-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; }
+      @media (max-width: 430px) { .pay-grid { gap: 8px; } }
+      .pay-card {
+        background: #fff;
+        border: 3px solid #000;
+        border-radius: 16px;
+        padding: 18px 8px 14px;
+        text-align: center;
+      }
+      .pay-card .pay-icon {
+        display: grid;
+        place-items: center;
+        width: 62px; height: 62px;
+        margin: 0 auto 10px;
+        border-radius: 50%;
+        background: var(--yellow);
+        border: 3px solid #000;
+      }
+      .pay-card .pay-icon svg { width: 34px; height: 34px; display: block; }
+      .pay-card h3 {
+        margin: 0 0 4px;
+        font-family: "Anton", "Archivo", Arial, sans-serif;
+        font-weight: 400;
+        text-transform: uppercase;
+        font-size: clamp(19px, 5.4vw, 26px);
+        line-height: 1.1;
+      }
+      .pay-card p { margin: 0; color: var(--muted); font-weight: 700; font-size: clamp(13px, 3.8vw, 15.5px); line-height: 1.35; }
+      .pay-block-note {
+        text-align: center;
+        font-weight: 900;
+        text-transform: uppercase;
+        font-size: clamp(16px, 4.6vw, 20px);
+        line-height: 1.4;
+        margin: 18px 0 0;
+      }
+      .pay-block-note .hl { color: var(--green-dark); }
+
       /* ---------- Benefícios ---------- */
       .functions { display: grid; grid-template-columns: 1fr; gap: 14px; max-width: 680px; margin: 0 auto 34px; }
       @media (min-width: 620px) { .functions { grid-template-columns: repeat(3, 1fr); } }
@@ -526,7 +584,36 @@
           </div>
         </div>
 
-        <p class="offer-note"><span class="free">Frete grátis</span> &bull; Pague somente na entrega<br />Cartão, Pix ou dinheiro direto ao entregador<br /><span style="color:var(--red);text-transform:uppercase">Últimas unidades &bull; Oferta por tempo limitado</span></p>
+        <p class="offer-note"><span class="free">Frete grátis</span> &bull; Pague somente na entrega<br /><span style="color:var(--red);text-transform:uppercase">Últimas unidades &bull; Oferta por tempo limitado</span></p>
+
+        <div class="pay-block">
+          <h3 class="pay-block-title">Formas de pagamento <span class="hl">na entrega</span></h3>
+          <p class="pay-block-sub"><span class="free">Sem pagar nada agora</span><br />Você só paga quando receber o produto, direto ao entregador.</p>
+          <div class="pay-grid">
+            <div class="pay-card">
+              <span class="pay-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="#0f7a37" stroke-width="2" stroke-linejoin="round"><path d="M12 2.5 21.5 12 12 21.5 2.5 12Z"/><path d="M12 7.5 16.5 12 12 16.5 7.5 12Z" fill="#0f7a37" stroke="none"/></svg>
+              </span>
+              <h3>Pix</h3>
+              <p>Pague pelo Pix na hora da entrega</p>
+            </div>
+            <div class="pay-card">
+              <span class="pay-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="#10131a" stroke-width="2" stroke-linecap="round"><rect x="2.5" y="5" width="19" height="14" rx="2.5"/><path d="M2.5 10h19"/><path d="M6 15h4"/></svg>
+              </span>
+              <h3>Cartão</h3>
+              <p>Pague no cartão direto ao entregador</p>
+            </div>
+            <div class="pay-card">
+              <span class="pay-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="#0f7a37" stroke-width="2"><rect x="2.5" y="6" width="19" height="12" rx="2"/><circle cx="12" cy="12" r="3.2"/><path d="M5.8 9.2h.01M18.2 14.8h.01" stroke-linecap="round" stroke-width="2.6"/></svg>
+              </span>
+              <h3>Dinheiro</h3>
+              <p>Pague em dinheiro na entrega</p>
+            </div>
+          </div>
+          <p class="pay-block-note">Pix, cartão ou dinheiro — <span class="hl">só na entrega</span></p>
+        </div>
       </section>
 
       <section id="beneficios">
@@ -595,11 +682,38 @@
           <div class="step">
             <span class="num">3</span>
             <h3>Receba e pague</h3>
-            <p>Onde houver entregador, você paga direto a ele, na hora da entrega do produto.</p>
+            <p>Onde houver entregador, você paga direto a ele, na hora da entrega: no Pix, no cartão ou em dinheiro.</p>
           </div>
         </div>
 
-        <p class="pay-methods">Aceitamos <span class="hl">cartão, Pix e dinheiro</span><br />na entrega</p>
+        <div class="pay-block">
+          <h3 class="pay-block-title">Formas de pagamento <span class="hl">na entrega</span></h3>
+          <p class="pay-block-sub"><span class="free">Sem pagar nada agora</span><br />Escolha como pagar quando o produto chegar:</p>
+          <div class="pay-grid">
+            <div class="pay-card">
+              <span class="pay-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="#0f7a37" stroke-width="2" stroke-linejoin="round"><path d="M12 2.5 21.5 12 12 21.5 2.5 12Z"/><path d="M12 7.5 16.5 12 12 16.5 7.5 12Z" fill="#0f7a37" stroke="none"/></svg>
+              </span>
+              <h3>Pix</h3>
+              <p>Pague pelo Pix na hora da entrega</p>
+            </div>
+            <div class="pay-card">
+              <span class="pay-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="#10131a" stroke-width="2" stroke-linecap="round"><rect x="2.5" y="5" width="19" height="14" rx="2.5"/><path d="M2.5 10h19"/><path d="M6 15h4"/></svg>
+              </span>
+              <h3>Cartão</h3>
+              <p>Pague no cartão direto ao entregador</p>
+            </div>
+            <div class="pay-card">
+              <span class="pay-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="#0f7a37" stroke-width="2"><rect x="2.5" y="6" width="19" height="12" rx="2"/><circle cx="12" cy="12" r="3.2"/><path d="M5.8 9.2h.01M18.2 14.8h.01" stroke-linecap="round" stroke-width="2.6"/></svg>
+              </span>
+              <h3>Dinheiro</h3>
+              <p>Pague em dinheiro na entrega</p>
+            </div>
+          </div>
+          <p class="pay-block-note">Nada agora — <span class="hl">só quando receber</span></p>
+        </div>
       </section>
 
       <section class="faq" id="duvidas">
