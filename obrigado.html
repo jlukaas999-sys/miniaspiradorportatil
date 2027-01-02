@@ -14,10 +14,11 @@
       gtag('js', new Date());
       gtag('config', 'AW-18569579344');
 
-      // Event snippet for Compra - Mini Aspirador Portátil conversion page
-      // Snippet estruturado do Google Ads: dispara ao abrir a página de
-      // obrigado. O valor vem da URL (?valor=139.90 ou ?valor=199.00) e o
-      // transaction_id é único a cada compra.
+      // Event snippet for pixel aspirador conversion page
+      // Dispara ao abrir a página de obrigado, marcando a venda no
+      // Google Ads. O valor vem da URL (?valor=139.90 ou ?valor=199.00)
+      // e o transaction_id é único a cada compra, para o Google não
+      // descartar vendas repetidas como duplicadas.
       (function () {
         var params = new URLSearchParams(window.location.search);
         var raw = (params.get('valor') || '').replace(',', '.');
@@ -28,7 +29,7 @@
             : 'aspirador-' + Date.now().toString(36) + '-' +
               Math.random().toString(36).slice(2, 12);
         gtag('event', 'conversion', {
-          'send_to': 'AW-18569579344/tjYMCJiNwNkdENCW1ZZF',
+          'send_to': 'AW-18569579344/cs96CMfftNodENCW1ZZF',
           'value': (value === 139.9 || value === 199) ? value : undefined,
           'currency': 'BRL',
           'transaction_id': transactionId
