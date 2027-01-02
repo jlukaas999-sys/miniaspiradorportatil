@@ -1,0 +1,145 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="color-scheme" content="light dark" />
+    <link rel="icon" href="data:," />
+    <title>Obrigado!</title>
+    <!-- Google tag (gtag.js) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=AW-18569579344"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag() { dataLayer.push(arguments); }
+      gtag('js', new Date());
+      gtag('config', 'AW-18569579344');
+
+      // Event snippet for pixel aspirador conversion page
+      // Dispara ao abrir a página de obrigado, marcando a venda no
+      // Google Ads. O valor vem da URL (?valor=139.90 ou ?valor=199.00)
+      // e o transaction_id é único a cada compra, para o Google não
+      // descartar vendas repetidas como duplicadas.
+      (function () {
+        var params = new URLSearchParams(window.location.search);
+        var raw = (params.get('valor') || '').replace(',', '.');
+        var value = parseFloat(raw);
+        var transactionId =
+          window.crypto && typeof window.crypto.randomUUID === 'function'
+            ? window.crypto.randomUUID()
+            : 'aspirador-' + Date.now().toString(36) + '-' +
+              Math.random().toString(36).slice(2, 12);
+        gtag('event', 'conversion', {
+          'send_to': 'AW-18569579344/cs96CMfftNodENCW1ZZF',
+          'value': (value === 139.9 || value === 199) ? value : undefined,
+          'currency': 'BRL',
+          'transaction_id': transactionId
+        });
+      })();
+    </script>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <style>
+      :root {
+        --bg: #eef6f1;
+        --card: #ffffff;
+        --ink: #14261c;
+        --muted: #4c6357;
+        --green: #16a34a;
+        --green-deep: #15803d;
+        --ring: rgba(22, 163, 74, 0.16);
+        --shadow: 0 24px 60px rgba(20, 60, 38, 0.14);
+      }
+      @media (prefers-color-scheme: dark) {
+        :root {
+          --bg: #0c1711;
+          --card: #14231a;
+          --ink: #eef7f1;
+          --muted: #a9c2b3;
+          --green: #22c55e;
+          --green-deep: #4ade80;
+          --ring: rgba(34, 197, 94, 0.18);
+          --shadow: 0 24px 60px rgba(0, 0, 0, 0.45);
+        }
+      }
+      * { box-sizing: border-box; }
+      html, body { height: 100%; }
+      body {
+        margin: 0;
+        font-family: "Archivo", system-ui, -apple-system, "Segoe UI", sans-serif;
+        background:
+          radial-gradient(560px 380px at 50% -8%, var(--ring), transparent 70%),
+          var(--bg);
+        color: var(--ink);
+        display: grid;
+        place-items: center;
+        padding: 24px 20px calc(24px + max(env(safe-area-inset-bottom, 0px), var(--bottom-padding, 0px)));
+      }
+      main {
+        width: min(520px, 100%);
+        background: var(--card);
+        border-radius: 28px;
+        box-shadow: var(--shadow);
+        padding: clamp(40px, 9vw, 64px) clamp(24px, 7vw, 48px);
+        text-align: center;
+      }
+      .check {
+        width: 104px;
+        height: 104px;
+        margin: 0 auto 28px;
+        display: block;
+      }
+      .check circle {
+        fill: var(--ring);
+      }
+      .check .disc {
+        fill: var(--green);
+      }
+      .check path {
+        fill: none;
+        stroke: #fff;
+        stroke-width: 7;
+        stroke-linecap: round;
+        stroke-linejoin: round;
+        stroke-dasharray: 60;
+        stroke-dashoffset: 60;
+        animation: draw 0.55s ease-out 0.25s forwards;
+      }
+      @keyframes draw {
+        to { stroke-dashoffset: 0; }
+      }
+      h1 {
+        margin: 0 0 14px;
+        font-size: clamp(2.4rem, 9vw, 3.4rem);
+        font-weight: 800;
+        letter-spacing: -0.02em;
+        line-height: 1.05;
+      }
+      p {
+        margin: 0;
+        font-size: clamp(1.15rem, 4.6vw, 1.4rem);
+        font-weight: 500;
+        line-height: 1.45;
+        color: var(--muted);
+      }
+      p strong { color: var(--green-deep); font-weight: 700; }
+      @media (prefers-reduced-motion: reduce) {
+        .check path { animation: none; stroke-dashoffset: 0; }
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <svg class="check" viewBox="0 0 104 104" role="img" aria-label="Compra confirmada">
+        <circle cx="52" cy="52" r="52" />
+        <circle class="disc" cx="52" cy="52" r="40" />
+        <path d="M36 53.5 47 64 69 41" />
+      </svg>
+      <h1>Obrigado!</h1>
+      <p>Sua compra foi <strong>realizada com sucesso</strong>.</p>
+    </main>
+  </body>
+</html>
